@@ -661,6 +661,10 @@ class Media extends Settings_Component implements Setup {
 	}
 
 	public function down_sync_asset() {
+		if ( ! current_user_can( 'upload_files' ) ) {
+			wp_send_json_error( null, 403 );
+		}
+
 		$nonce = Utils::get_sanitized_text( 'nonce', INPUT_POST );
 		if ( wp_verify_nonce( $nonce, 'wp_rest' ) ) {
 			$asset = $this->get_asset_payload();
