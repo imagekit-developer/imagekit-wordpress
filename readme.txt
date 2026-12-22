@@ -3,7 +3,7 @@ Contributors: imagekit
 Donate link: 
 Tags: images,image management, image manipulation, image optimization, image optimisation,imagekit, wepb,photo, photos, picture, pictures, thumbnail, thumbnails, upload, batch, cdn, content delivery network
 Requires at least: 4.7
-Tested up to: 6.9.4
+Tested up to: 7.2
 Requires PHP: 5.6
 Stable tag: STABLETAG
 License: GPLv2 or later
