@@ -100,8 +100,9 @@ Your site immediately reverts to serving your original WordPress media URLs sinc
 
 1. Guided Setup Wizard to connect your ImageKit account in minutes.
 2. ImageKit settings dashboard with asset delivery controls and usage overview.
-3. Responsive image breakpoints and video delivery settings.
-4. ImageKit Media Library (DAM) inside WordPress.
+3. Responsive image breakpoints settings.
+4. Video delivery and global transformation settings.
+5. ImageKit Media Library (DAM) inside WordPress.
 
 == Changelog ==
 
