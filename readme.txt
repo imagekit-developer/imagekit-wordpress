@@ -106,6 +106,9 @@ Your site immediately reverts to serving your original WordPress media URLs sinc
 
 == Changelog ==
 
+= 5.0.2 =
+* Require media upload permission when importing assets from ImageKit.
+
 = 5.0.1 =
 * Fixed PHP named arguments compatibility issue.
 
