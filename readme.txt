@@ -1,32 +1,32 @@
-=== ImageKit - URL based image manipulation and optimization ===
+=== ImageKit – Image & Video Optimization, CDN and DAM ===
 Contributors: imagekit
-Donate link: 
-Tags: images,image management, image manipulation, image optimization, image optimisation,imagekit, wepb,photo, photos, picture, pictures, thumbnail, thumbnails, upload, batch, cdn, content delivery network
+Donate link:
+Tags: image optimization, video optimization, cdn, webp, avif
 Requires at least: 4.7
-Tested up to: 6.9.4
+Tested up to: 7.2
 Requires PHP: 5.6
 Stable tag: STABLETAG
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Faster & lighter experience for your users. Deliver optimized images on all platforms instantly using ImageKit.
+Faster & lighter experience for your users. Deliver optimized images and videos on all platforms instantly using ImageKit.
 
 == Description ==
 
-Images make up a critical part of all websites and mobile applications these days. They are the centerpieces of a great product and user experience. Managing your images and delivering the perfect image, tailored and optimized for your user’s device is, therefore, more critical than it has ever been. However, this takes up a lot of development and maintenance time that could have otherwise been used in building your core product. This is where ImageKit can excel.
+Images and videos make up a critical part of all websites and mobile applications these days. They are the centerpieces of a great product and user experience. Managing your media and delivering the perfect asset, tailored and optimized for your user's device is, therefore, more critical than it has ever been. However, this takes up a lot of development and maintenance time that could have otherwise been used in building your core product. This is where ImageKit can excel.
 
-This plugin will **automatically update all the image URLs in your post** so that images are fetched from ImageKit for optimization and faster delivery instead of your web server.
+This plugin will **automatically update your image and video URLs** so that media is fetched from ImageKit for optimization and faster delivery instead of your web server, while also giving you access to your ImageKit Media Library (DAM) right inside WordPress.
 
-= Gets the best out of all your images in less than 10 minutes =
+= Get the best out of all your images and videos in less than 10 minutes =
 
-* Your existing images get all the benefits instantly.
-* Size, quality & format optimizations work automatically.
-* URL-based image transformations like resize, crop, rotate etc.
-* Responsive images for a tailored experience across devices.
-* Up to 50% load time reduction with quality and format settings.
-* CDN-powered delivery of images across the globe.
-* Simple dashboard to monitor usage and manage your images.
-* Easy to integrate SDKs for uploads and other features.
+* Your existing images and videos get all the benefits instantly.
+* Automatic WebP and AVIF conversion along with smart quality optimization.
+* Video optimization and delivery with global video transformations.
+* Responsive images with customizable breakpoints for a tailored experience across devices.
+* URL-based image transformations like resize, crop, rotate, and more.
+* Access and import assets from your ImageKit Media Library directly inside WordPress.
+* CDN-powered delivery of images, videos, and other assets across the globe.
+* Simple dashboard to monitor usage and manage your media.
 
 = Requirements =
 
@@ -37,59 +37,72 @@ You just need to [Create an account](https://imagekit.io/registration) on ImageK
 * [Main website](https://imagekit.io)
 * [Website analyzer](https://imagekit.io/website-analyzer)
 * [Features](https://imagekit.io/features)
-* [Help center](https://help.imagekit.io)
-* [Developer documentation](https://docs.imagekit.io)
+* [WordPress integration guide](https://imagekit.io/docs/integration/wordpress)
+* [Developer documentation](https://imagekit.io/docs)
 * [Blog](https://imagekit.io/blog)
 
 = Support =
 
-* Support Email: [developer@imagekit.io](developer@imagekit.io)
+* Support Email: [developer@imagekit.io](mailto:developer@imagekit.io)
 
 
 == Installation ==
 
-1. Upload the plugin files to the `/wp-content/plugins/plugin-name` directory, or install the plugin through the WordPress plugins screen directly.
-2. Activate the plugin through the 'Plugins' screen in WordPress
-3. Use the Settings->ImageKit setting screen to configure the plugin. Check out [WordPress integration guide](https://help.imagekit.io/integrating-imagekit/quick-integration/integrate-imagekit-on-wordpress-website)
+1. Upload the plugin files to the `/wp-content/plugins/imagekit` directory, or install the plugin through the WordPress plugins screen directly.
+2. Activate the plugin through the **Plugins** screen in WordPress.
+3. Open **ImageKit** from your WordPress admin sidebar to run the guided **Setup Wizard** and connect your ImageKit account.
+4. Customize image, video, and responsive breakpoint settings anytime from the **ImageKit** settings dashboard.
+5. Browse and import assets from your **ImageKit Media Library** directly within WordPress. Check out the [WordPress integration guide](https://imagekit.io/docs/integration/wordpress) for a full walkthrough.
 
-== Frequently asked questions ==
+== Frequently Asked Questions ==
 
-= Do I have to register on ImageKit.io to use this module? =
+= Do I have to register on ImageKit.io to use this plugin? =
 
 Yes, you need to [create an account](https://imagekit.io/registration) on https://imagekit.io first to use this plugin.
 
-= How does this plugin works? =
+= How does this plugin work? =
 
-This plugin changes the HTML content of the post to replace base URL with ImageKit endpoint so that images are loaded via ImageKit.
+This plugin automatically rewrites your front-end image and video URLs to use your ImageKit URL endpoint so media is optimized and delivered via ImageKit's global CDN. Your original files on WordPress are never modified.
 
-= I installed the plugin but Google pagespeed insights is still showing image related warnings =
+= Does ImageKit automatically convert images to WebP and AVIF? =
 
-This plugin automatically optimize the images and serve them in next-gen format including WebP. However, this plugin does not automatically resize the images as per the layout. WordPress 4.4 has [added native support for responsive image](https://make.wordpress.org/core/2015/11/10/responsive-images-in-wordpress-4-4/). [Learn more](https://viastudio.com/optimizing-your-theme-for-wordpress-4-4s-responsive-images/) to make your themes image responsive.
+Yes, ImageKit automatically detects browser support and delivers the best next-gen format (such as AVIF or WebP) along with optimal quality compression.
 
-= Do I have to manually change the old posts to optimize their images? =
+= Does this plugin support video optimization? =
 
-No, this plugin automatically takes care of that.
+Yes, you can enable video delivery through ImageKit and apply global video transformations from the ImageKit settings dashboard.
+
+= Does it support responsive images? =
+
+Yes, the plugin includes responsive image settings with customizable breakpoints so visitors receive properly sized images for their device.
+
+= Do I have to manually change old posts to optimize their media? =
+
+No, this plugin automatically takes care of existing and new posts.
+
+= Can I access my ImageKit Media Library inside WordPress? =
+
+Yes, once connected, you can browse and import images and videos directly from your ImageKit Media Library within WordPress.
 
 = Does this plugin support custom CNAME? =
 
-Yes, you can email developer@imagekit.io to configure custom CNAME for your account and then specify that in the plugin setting page.
+Yes, you can configure a custom domain (CNAME) for your ImageKit account and use it as your URL endpoint in the plugin settings.
 
 = Can I configure this plugin to use ImageKit for custom upload directories? =
 
-Yes, you can specify any number of custom directory locations on plugin settings page
+Yes, you can specify custom directory locations and choose which asset categories (images, videos, or other files) are delivered via ImageKit on the settings page.
 
-= Does ImageKit support all image formats? =
+= What happens if I deactivate the plugin? =
 
-ImageKit supports all popular image formats that cover 99.99% of the use case. On the settings page, you can further configure if you want to allow or disallow a particular file type to be loaded via ImageKit.
-
-= I installed the plugin, but the ImageKit website analyzer is suggesting more optimization. =
-
-This is because image dimensions are not as per the layout. We could have done it using Javascript in the frontend like other plugins, but we do not recommend it. The browser triggers the image load as soon as it sees an image URL in HTML and intentionally delaying this while Javascript calculates the ideal width will ultimately slow down the image load for your users. WordPress 4.4 has [added native support for a responsive image](https://make.wordpress.org/core/2015/11/10/responsive-images-in-wordpress-4-4/). [Learn more](https://viastudio.com/optimizing-your-theme-for-wordpress-4-4s-responsive-images/) to make your themes image responsive.
-
+Your site immediately reverts to serving your original WordPress media URLs since your original files are never modified.
 
 == Screenshots ==
 
-1
+1. Guided Setup Wizard to connect your ImageKit account in minutes.
+2. ImageKit settings dashboard with asset delivery controls and usage overview.
+3. Responsive image breakpoints settings.
+4. Video delivery and global transformation settings.
+5. ImageKit Media Library (DAM) inside WordPress.
 
 == Changelog ==
 
@@ -157,4 +170,3 @@ Added CNAME support
 == Upgrade notice ==
 
 Updated integration steps and documentation links.
-
